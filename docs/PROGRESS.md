@@ -1,0 +1,3 @@
+# CouncilAI Build Progress
+
+- **P2_LLM_GATEWAY**: Created `src/lib/llm/{types,json-parse,gemini,groq,pricing,mock,router}.ts`, `scripts/check-models.mjs`, and `src/lib/__tests__/llm-router.test.ts`; verified `typecheck`, `lint`, `vitest` (15/15 passing), `next build`, and live `check-models.mjs` probe (`gemini-4-hydrogen`, `gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `openai/gpt-oss-120b`, `openai/gpt-oss-20b` OK; zero key leaks). Supports dynamic fallback chains (both `GEMINI_CHAIN_*`/`GROQ_CHAIN_*` and `GEMINI_PRO_CHAIN`/`GROQ_*` aliases), 403/404 dead-model circuit breaking, 429/5xx jittered backoff, provider semaphores, cross-provider `preferOppositeOf` routing, and 1-pass JSON/Zod repair.
