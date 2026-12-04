@@ -91,9 +91,9 @@ const providerSemaphores: Record<LLMProviderName, Semaphore> = {
 
 const deadModels = new Set<string>();
 
-const MAX_TRANSIENT_RETRIES = 2;
+const MAX_TRANSIENT_RETRIES = 1;
 const RETRY_BASE_MS = 500;
-const RETRY_MAX_WAIT_MS = 4000;
+const RETRY_MAX_WAIT_MS = 1500;
 
 export function clearDeadModels(): void {
   deadModels.clear();
@@ -423,7 +423,9 @@ export async function callLLM<T>(req: LLMRequest<T>): Promise<LLMResult<T>> {
     );
   }
 
-  const timeoutMs = req.timeoutMs ?? (req.tier === "deep" ? 75_000 : 40_000);
+  const timeoutMs =
+    req.timeoutMs ??
+    (req.tier === "deep" ? 60_000 : req.tier === "reason" ? 40_000 : 25_000);
   const primaryModel = candidates[0].model;
 
   let totalAttempts = 0;

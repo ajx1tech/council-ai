@@ -27,6 +27,10 @@ const EnvSchema = z.object({
   GROQ_CHAIN_DEEP: nonEmptyOptionalString,
   COUNCIL_MOCK: nonEmptyOptionalString,
   COUNCIL_ACCESS_CODE: nonEmptyOptionalString,
+  LIVE_RUNS_PER_HOUR: z.preprocess(
+    (val) => (typeof val === "string" && val.trim() === "" ? undefined : val),
+    z.coerce.number().int().positive().optional()
+  ),
   COUNCIL_RATE_LIMIT_PER_HOUR: z.preprocess(
     (val) => (typeof val === "string" && val.trim() === "" ? undefined : val),
     z.coerce.number().int().positive().default(20)
@@ -66,5 +70,6 @@ export function getAccessCode(): string | undefined {
 }
 
 export function getRateLimitPerHour(): number {
-  return getServerEnv().COUNCIL_RATE_LIMIT_PER_HOUR;
+  const env = getServerEnv();
+  return env.LIVE_RUNS_PER_HOUR ?? env.COUNCIL_RATE_LIMIT_PER_HOUR;
 }

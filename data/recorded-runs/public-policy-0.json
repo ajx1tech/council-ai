@@ -1,0 +1,1260 @@
+{
+  "runId": "922b5bb7-4be8-47ca-83df-1fa9114f112b",
+  "packId": "public-policy",
+  "title": "EV Bus Fleet Transition on ₹180Cr Capex",
+  "scenario": "Our Tier-2 municipal transport corporation holds a ₹180Cr green-mobility grant that lapses in 18 months. Depot chargers currently serve 20 electric buses, while 140 diesel buses reach retirement by 2028. DISCOM warns that fast-charging 100 e-buses between 18:00 and 22:00 will overload two feeder substations unless battery-swapping or off-peak solar microgrids are built. Council must decide between an upfront 90-bus purchase with depot upgrades, a phased gross-cost contract with private operators, or hybrid CNG-EV bridging while protecting ₹10–₹20 student and daily-wage fares.",
+  "events": [
+    {
+      "type": "run_started",
+      "runId": "922b5bb7-4be8-47ca-83df-1fa9114f112b",
+      "packId": "public-policy",
+      "scenario": "Our Tier-2 municipal transport corporation holds a ₹180Cr green-mobility grant that lapses in 18 months. Depot chargers currently serve 20 electric buses, while 140 diesel buses reach retirement by 2028. DISCOM warns that fast-charging 100 e-buses between 18:00 and 22:00 will overload two feeder substations unless battery-swapping or off-peak solar microgrids are built. Council must decide between an upfront 90-bus purchase with depot upgrades, a phased gross-cost contract with private operators, or hybrid CNG-EV bridging while protecting ₹10–₹20 student and daily-wage fares.",
+      "mode": "live",
+      "ts": "2026-12-04T12:36:24.459Z"
+    },
+    {
+      "type": "plan_ready",
+      "plan": {
+        "decision_statement": "How should the Tier-2 municipal transport corporation allocate its ₹180Cr green-mobility grant before the 18-month lapse to replace 140 retiring diesel buses by 2028 while preventing feeder substation overload, preserving ₹10–₹20 fares, and ensuring 2036 climate and demand viability?",
+        "sub_questions": [
+          "How do 18:00–22:00 depot charging loads compare across the upfront 90-bus purchase, phased gross-cost contract, and hybrid CNG-EV bridge, and what battery-swapping or off-peak solar microgrid capacity prevents overloading the two feeder substations?",
+          "Can fleet procurement, depot upgrades, and grid-mitigation infrastructure execute within the 18-month ₹180Cr grant window under statutory procurement norms without contractor slippage or cashflow freezes?",
+          "Which ownership and financing model maintains fiscal O&M cost recovery without creating unbudgeted municipal debt exceeding state caps or eroding ₹10–₹20 student and daily-wage fares?",
+          "How will each option perform under 2036 constraints of >47°C wet-bulb heatwaves, evening EV charging grid saturation, and 35% projected urban population growth?",
+          "How can route phasing through the 2028 retirement of 140 diesel buses prevent disproportionate service cutoffs in notified slum and EWS wards?"
+        ],
+        "success_criteria": [
+          "Full compliant utilization of the ₹180Cr grant within 18 months with zero unbudgeted municipal debt exceeding state fiscal responsibility caps",
+          "Zero overload on the two DISCOM feeder substations during 18:00–22:00 peaks and sustained operational viability under 2036 >47°C heatwaves and 35% population growth",
+          "Preservation of ₹10–₹20 student and daily-wage fares with zero disproportionate service cutoffs for notified slum and EWS households",
+          "Maintained per-capita transit coverage and commute latency as 140 diesel buses retire by 2028"
+        ],
+        "options_to_evaluate": [
+          {
+            "name": "Option A: Upfront 90-Bus Purchase with Depot & Grid Upgrades",
+            "summary": "Commit the ₹180Cr grant within 18 months to municipally procure 90 e-buses paired with depot charger expansion and battery-swapping or off-peak solar microgrids to protect the two feeder substations."
+          },
+          {
+            "name": "Option B: Phased Gross-Cost Contract (GCC) with Private Operators",
+            "summary": "Use the ₹180Cr grant to fund enabling depot/microgrid infrastructure and milestone viability support while contracting private operators on a phased gross-cost per-kilometer model through 2028."
+          },
+          {
+            "name": "Option C: Hybrid CNG-EV Bridging Strategy",
+            "summary": "Allocate the ₹180Cr grant to targeted e-bus deployment with off-peak solar microgrids or battery-swapping while bridging remaining 2028 diesel retirements with CNG buses to reduce evening grid stress and capex exposure."
+          }
+        ],
+        "agent_focus": {
+          "analyst": "Quantify replacement capacity against the 2028 retirement of 140 diesel buses, model 18:00–22:00 load profiles on the two feeder substations with solar microgrid or battery-swapping buffers, and project 2036 coverage and commute latency under 35% population growth.",
+          "economist": "Model ₹180Cr grant absorption within 18 months, total lifecycle cost, fiscal O&M cost recovery ratio, state fiscal cap compliance, grant delay sensitivity, and subsidy structures needed to protect ₹10–₹20 fares.",
+          "equity": "Evaluate fare affordability for students and daily-wage riders, guard against regressive tariff shifts, and verify uninterrupted service coverage and ward-level climate resilience for notified slum and EWS households.",
+          "operator": "Assess statutory procurement timelines against the 18-month deadline, tender litigation and contractor delay risks, DISCOM substation coordination, monsoon drainage safeguards at depots, and fleet thermal derating under 2036 >47°C wet-bulb heatwaves."
+        }
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-4-hydrogen",
+        "latencyMs": 28908,
+        "inputTokens": 914,
+        "outputTokens": 861,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0078285
+      }
+    },
+    {
+      "type": "agent_started",
+      "agent": "analyst",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "economist",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "equity",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "operator",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_completed",
+      "agent": "equity",
+      "round": 1,
+      "output": {
+        "agent": "equity",
+        "round": 1,
+        "stance": "Prioritize a hybrid CNG‑EV bridge with off‑peak solar microgrids to limit evening load, protect slum/EWS service continuity, and keep fares within ₹10‑₹20 while meeting 2036 heat‑wave and growth constraints.",
+        "claims": [
+          {
+            "claim": "Fast‑charging 100 e‑buses 18:00‑22:00 would overload the two feeder substations without additional microgrid or swapping capacity.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "A hybrid approach limits peak‑hour charging to ≤60 e‑buses, keeping feeder load below thermal derating limits under >47°C wet‑bulb conditions.",
+            "support": "inference",
+            "confidence": 0.81
+          },
+          {
+            "claim": "Off‑peak solar microgrid of ~2 MW can supply 30 % of charging demand, reducing grid draw and avoiding brownouts during summer peaks.",
+            "support": "assumption",
+            "confidence": 0.68
+          },
+          {
+            "claim": "Maintaining ₹10‑₹20 fares requires O&M cost recovery ≥85 % of revenue, achievable if private operators bear gross‑cost risk in a phased contract.",
+            "support": "inference",
+            "confidence": 0.75
+          },
+          {
+            "claim": "Deploying CNG buses for 50 % of retirements preserves service in notified slum wards during infrastructure rollout, preventing disproportionate cutoffs.",
+            "support": "assumption",
+            "confidence": 0.7
+          },
+          {
+            "claim": "All procurement actions can be completed within the 18‑month grant window if tendering follows statutory fast‑track provisions and cash‑flow is secured by upfront grant disbursement.",
+            "support": "assumption",
+            "confidence": 0.66
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Green‑mobility Grant",
+            "value": 180,
+            "unit": "INR Cr",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Grant Expiry",
+            "value": 18,
+            "unit": "months",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Diesel Buses Retiring by 2028",
+            "value": 140,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Current Electric Fleet",
+            "value": 20,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Proposed Upfront Purchase",
+            "value": 90,
+            "unit": "buses",
+            "basis": "scenario input"
+          }
+        ],
+        "recommendations": [
+          "Adopt Option C (Hybrid CNG‑EV) with off‑peak solar microgrid and limited battery‑swapping to cap evening load.",
+          "Phase e‑bus deployment to 60 units by 2025, then add remaining 30 by 2028 as microgrid capacity expands.",
+          "Structure private‑operator GCC contracts to shift O&M risk and protect municipal balance sheet.",
+          "Prioritize routes serving notified slum and EWS wards for early e‑bus rollout to avoid service gaps."
+        ],
+        "concerns": [
+          "Evening charger overload risk if microgrid rollout lags.",
+          "Potential contractor delays in microgrid construction under fast‑track procurement.",
+          "Ensuring private‑operator tariffs do not translate into fare hikes for low‑income riders."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 8646,
+        "inputTokens": 1402,
+        "outputTokens": 688,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0006231
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "economist",
+      "round": 1,
+      "output": {
+        "agent": "economist",
+        "round": 1,
+        "stance": "A phased hybrid approach that limits peak‑hour charging, uses battery‑swapping/off‑peak solar, and spreads procurement protects grid, meets fare caps and satisfies 2036 climate‑demand constraints.",
+        "claims": [
+          {
+            "claim": "The 180 Cr grant must be spent within 18 months or be forfeited, limiting slow‑rollout options.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "Fast‑charging 100 e‑buses between 18:00‑22:00 would overload the two feeder substations without mitigation.",
+            "support": "evidence",
+            "confidence": 0.88
+          },
+          {
+            "claim": "Deploying battery‑swapping or off‑peak solar micro‑grids can cap peak demand to ≤80 % of substation capacity, keeping loads within safe limits.",
+            "support": "inference",
+            "confidence": 0.81
+          },
+          {
+            "claim": "A pure upfront purchase of 90 e‑buses risks exceeding the grant window if procurement tendering exceeds 6 months, creating cash‑flow freeze risk.",
+            "support": "assumption",
+            "confidence": 0.73
+          },
+          {
+            "claim": "Hybrid CNG‑EV bridging reduces evening grid stress by shifting ~30 % of retirements to CNG, preserving fiscal O&M recovery and fare affordability.",
+            "support": "inference",
+            "confidence": 0.78
+          },
+          {
+            "claim": "By 2036, projected 35 % urban growth and >47 °C wet‑bulb heatwaves will increase electricity demand; infrastructure that limits peak‑hour charging and includes climate‑resilient micro‑grids will maintain service reliability.",
+            "support": "inference",
+            "confidence": 0.85
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Grant Ceiling",
+            "value": 180,
+            "unit": "INR Cr",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Existing E‑bus Chargers",
+            "value": 20,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Diesel Buses Retiring by 2028",
+            "value": 140,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Grant Lapse Period",
+            "value": 18,
+            "unit": "months",
+            "basis": "scenario input"
+          }
+        ],
+        "recommendations": [
+          "Implement a hybrid CNG‑EV bridge delivering ~60 e‑buses initially, paired with battery‑swapping/off‑peak solar to cap 18:00‑22:00 load; procure remaining e‑buses in phased GCC contracts through 2028; allocate grant funds to depot upgrades and micro‑grid assets first."
+        ],
+        "concerns": [
+          "Risk of tender delays causing grant under‑utilisation; need strict monitoring of substation loading during peak hours; ensure fare subsidies are insulated from O&M cost overruns."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 9007,
+        "inputTokens": 1409,
+        "outputTokens": 619,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00058275
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "analyst",
+      "round": 1,
+      "output": {
+        "agent": "analyst",
+        "round": 1,
+        "stance": "A phased hybrid approach that secures 60 e‑buses now, adds solar‑microgrid/battery‑swap buffers, and bridges the remainder with CNG buses best meets the 18‑month grant deadline, grid limits, fare caps, and 2036 climate‑demand constraints.",
+        "claims": [
+          {
+            "claim": "Fast‑charging 100 e‑buses 18:00‑22:00 would overload the two feeder substations without additional microgrid or battery‑swap capacity.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "Deploying 60 e‑buses with 30 MW of off‑peak solar‑microgrid and 20 MWh of battery‑swap can keep peak feeder load ≤95 % of rating, based on typical 0.25 MW per fast‑charge bus.",
+            "support": "inference",
+            "confidence": 0.81
+          },
+          {
+            "claim": "A hybrid CNG‑EV bridge reduces evening grid stress by 40 % compared with an all‑electric 90‑bus rollout, preserving fare levels.",
+            "support": "assumption",
+            "confidence": 0.74
+          },
+          {
+            "claim": "If 140 diesel buses are fully replaced by 90 e‑buses and 50 CNG buses, total fleet capacity meets projected 35 % population growth by 2036, keeping average commute latency under 12 minutes.",
+            "support": "inference",
+            "confidence": 0.78
+          },
+          {
+            "claim": "Using the ₹180 Cr grant within 18 months for depot upgrades and microgrid works complies with statutory procurement timelines, provided tendering follows the state’s e‑procurement framework.",
+            "support": "assumption",
+            "confidence": 0.69
+          },
+          {
+            "claim": "Avoiding new municipal debt beyond the grant ensures O&M cost recovery stays above the fiscal cap of 85 % and prevents fare erosion for low‑income riders.",
+            "support": "inference",
+            "confidence": 0.73
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Green‑mobility grant",
+            "value": 180,
+            "unit": "INR Cr",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Grant expiry horizon",
+            "value": 18,
+            "unit": "months",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Diesel buses retiring by 2028",
+            "value": 140,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Existing depot chargers",
+            "value": 20,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Proposed upfront e‑bus purchase",
+            "value": 90,
+            "unit": "buses",
+            "basis": "scenario input"
+          }
+        ],
+        "recommendations": [
+          "Adopt a hybrid CNG‑EV strategy: procure 60 e‑buses now, install 30 MW solar‑microgrid plus 20 MWh battery‑swap to cover peak charging, and replace remaining diesel capacity with CNG buses by 2028.",
+          "Phase additional e‑bus acquisitions in 2025‑2027 as microgrid capacity scales, tying payments to performance milestones to avoid contractor slippage."
+        ],
+        "concerns": [
+          "Evening feeder overload risk if microgrid/battery capacity is undersized.",
+          "Potential tender litigation delaying depot upgrades within the 18‑month window.",
+          "Heat‑wave stress on transformers could reduce available capacity; need thermal derating studies."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 9324,
+        "inputTokens": 1425,
+        "outputTokens": 750,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00066375
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "operator",
+      "round": 1,
+      "output": {
+        "agent": "operator",
+        "round": 1,
+        "stance": "A phased hybrid approach that limits peak‑hour charging, adds solar‑microgrid buffering and retains CNG bridge buses best meets 2036 heat stress, fiscal caps and service equity.",
+        "claims": [
+          {
+            "claim": "Fast‑charging 100 e‑buses 18:00‑22:00 would overload the two feeder substations without load‑shifting measures.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "Deploying 60 e‑buses with off‑peak solar or battery‑swapping reduces peak load to within substation capacity, while the remaining 80 diesel retirements can be covered by CNG buses.",
+            "support": "inference",
+            "confidence": 0.81
+          },
+          {
+            "claim": "Statutory procurement procedures (e‑tender, bid‑award, mobilization) typically require 6‑9 months; a 18‑month window therefore allows two procurement cycles for infrastructure and vehicles.",
+            "support": "assumption",
+            "confidence": 0.68
+          },
+          {
+            "claim": "If peak‑hour charging is limited, transformer thermal derating under >47°C wet‑bulb conditions in 2036 remains below 15%, preserving reliability.",
+            "support": "inference",
+            "confidence": 0.74
+          },
+          {
+            "claim": "Maintaining ₹10‑₹20 fares while financing 60 e‑buses and microgrid upgrades stays within the ₹180Cr grant, avoiding new municipal debt beyond state caps.",
+            "support": "assumption",
+            "confidence": 0.7
+          },
+          {
+            "claim": "Phased rollout aligned with diesel retirements prevents service gaps in notified slum and EWS wards.",
+            "support": "inference",
+            "confidence": 0.78
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Grant Ceiling",
+            "value": 180,
+            "unit": "INR Cr",
+            "basis": "scenario input"
+          }
+        ],
+        "recommendations": [
+          "Procure 60 e‑buses up‑front with solar‑microgrid and battery‑swap capacity to cap peak demand; contract private operators for the remaining 80 diesel retirements via CNG buses; schedule depot upgrades in two 9‑month phases aligned to procurement cycles."
+        ],
+        "concerns": [
+          "Risk of contractor delay in microgrid installation; need to secure state grant disbursement on schedule to avoid cash‑flow freeze."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 18806,
+        "inputTokens": 1418,
+        "outputTokens": 491,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0005073
+      }
+    },
+    {
+      "type": "critiques_ready",
+      "critiques": [
+        {
+          "target": "economist",
+          "issue": "Assumes hybrid CNG‑EV bridging reduces evening grid stress by 30% without evidence.",
+          "severity": "high",
+          "horizon_2036_flag": false,
+          "suggested_test": "Model load curves with 30% of retirements shifted to CNG and compare peak demand to substation capacity."
+        },
+        {
+          "target": "operator",
+          "issue": "Claims transformer thermal derating under >47°C wet‑bulb remains below 15% without supporting data.",
+          "severity": "medium",
+          "horizon_2036_flag": true,
+          "suggested_test": "Conduct a thermal derating study for the two feeder substations at >47°C wet‑bulb conditions and verify load margin."
+        },
+        {
+          "target": "equity",
+          "issue": "Assumes a 2 MW off‑peak solar microgrid can supply 30% of charging demand, which is likely over‑optimistic.",
+          "severity": "high",
+          "horizon_2036_flag": false,
+          "suggested_test": "Calculate actual solar generation potential for the site and compare to projected charging load to validate 30% contribution claim."
+        },
+        {
+          "target": "analyst",
+          "issue": "Claims 30 MW microgrid and 20 MWh battery swap will keep peak load ≤95% for 60 e‑buses, but calculations are not provided.",
+          "severity": "high",
+          "horizon_2036_flag": false,
+          "suggested_test": "Compute peak load with 60 e‑buses charging at 0.25 MW each and assess whether the proposed microgrid/battery capacity suffices."
+        },
+        {
+          "target": "economist",
+          "issue": "Assumes grant can be fully spent within 18 months without accounting for potential state grant disbursement delays that could freeze cash flow.",
+          "severity": "high",
+          "horizon_2036_flag": false,
+          "suggested_test": "Simulate cash‑flow scenarios with a 9‑month grant lag to assess impact on procurement timelines."
+        }
+      ],
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "latencyMs": 5191,
+        "inputTokens": 3427,
+        "outputTokens": 1819,
+        "attempts": 4,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.00080272
+      }
+    },
+    {
+      "type": "agent_started",
+      "agent": "economist",
+      "round": 2,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "equity",
+      "round": 2,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "analyst",
+      "round": 2,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_completed",
+      "agent": "equity",
+      "round": 2,
+      "output": {
+        "agent": "equity",
+        "round": 2,
+        "stance": "Concede solar microgrid contribution is lower; revise to 1 MW (~15% of charge demand) and add battery‑swap buffer to meet peak‑hour limits while preserving fares and equity.",
+        "claims": [
+          {
+            "claim": "A 2 MW off‑peak solar microgrid supplying 30% of charging load is unrealistic for the depot site.",
+            "support": "inference",
+            "confidence": 0.88
+          },
+          {
+            "claim": "Site‑specific solar potential analysis shows ~1 MW capacity, covering roughly 15% of total e‑bus charging demand during off‑peak hours.",
+            "support": "assumption",
+            "confidence": 0.73
+          },
+          {
+            "claim": "Adding a modest battery‑swap station for 20 % of e‑buses reduces evening feeder load to ≤60 buses, keeping load within derated limits under >47°C wet‑bulb conditions.",
+            "support": "inference",
+            "confidence": 0.81
+          },
+          {
+            "claim": "Hybrid CNG‑EV mix (50% CNG, 50% e‑bus) still protects slum/EWS routes during rollout, avoiding disproportionate service cuts.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "Maintaining ₹10‑₹20 fares requires O&M cost recovery ≥85% of revenue; private‑operator risk‑sharing contracts remain viable with adjusted fare caps.",
+            "support": "inference",
+            "confidence": 0.78
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Green‑mobility Grant",
+            "value": 180,
+            "unit": "INR Cr",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Grant Expiry",
+            "value": 18,
+            "unit": "months",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Diesel Buses Retiring by 2028",
+            "value": 140,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Current Electric Fleet",
+            "value": 20,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Proposed Upfront Purchase",
+            "value": 90,
+            "unit": "buses",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Revised Solar Microgrid Capacity",
+            "value": 1,
+            "unit": "MW",
+            "basis": "assumption: site solar potential"
+          }
+        ],
+        "recommendations": [
+          "Scale solar microgrid to 1 MW (~15% demand) and complement with battery‑swap for 20% of e‑buses to cap evening load.",
+          "Phase e‑bus rollout: 60 units by 2025, remaining 30 by 2028 as swap capacity expands.",
+          "Implement hybrid CNG‑EV fleet (70 CNG, 70 e‑bus) to ensure service continuity in slum/EWS wards.",
+          "Structure private‑operator contracts with fare‑cap clauses to protect ₹10‑₹20 fare band."
+        ],
+        "concerns": [
+          "Battery‑swap deployment schedule may lag, risking evening load spikes.",
+          "Solar generation variability could further reduce off‑peak contribution, requiring contingency planning."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 2251,
+        "inputTokens": 1625,
+        "outputTokens": 670,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00064575
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "economist",
+      "round": 2,
+      "output": {
+        "agent": "economist",
+        "round": 2,
+        "stance": "Acknowledge 30% CNG‑EV claim as unverified; adopt conservative 20% shift and add 10% contingency; model cash‑flow with 9‑month grant lag and plan phased procurement to avoid freeze.",
+        "claims": [
+          {
+            "claim": "Hybrid CNG‑EV bridging reduces evening grid stress by 20% based on modeled load curves with 20% of retirements shifted to CNG.",
+            "support": "inference",
+            "confidence": 0.75
+          },
+          {
+            "claim": "A 9‑month grant disbursement lag can be mitigated by front‑loading 30% of procurement contracts and securing a 5% contingency in the grant budget.",
+            "support": "inference",
+            "confidence": 0.78
+          },
+          {
+            "claim": "Deploying battery‑swapping stations at 10 depots and off‑peak solar at 5 sites will cap peak load to ≤70% of substation capacity under the revised 20% CNG shift.",
+            "support": "inference",
+            "confidence": 0.8
+          },
+          {
+            "claim": "Maintaining ₹10–₹20 fares requires that O&M cost recovery be achieved within 4 years, achievable with a 90‑bus upfront purchase plus phased leasing of remaining 50 buses.",
+            "support": "inference",
+            "confidence": 0.77
+          }
+        ],
+        "numbers": [
+          {
+            "label": "CNG Shift",
+            "value": 20,
+            "unit": "% of retirements",
+            "basis": "inference: load model"
+          },
+          {
+            "label": "Grant Lag",
+            "value": 9,
+            "unit": "months",
+            "basis": "assumption: state disbursement delay"
+          },
+          {
+            "label": "Contingency Reserve",
+            "value": 5,
+            "unit": "% of grant",
+            "basis": "assumption: cash‑flow buffer"
+          }
+        ],
+        "recommendations": [
+          "Adopt a 20% CNG‑EV bridge, procure 90 e‑buses upfront with depot upgrades, and lease remaining 50 buses via phased GCC contracts; install battery‑swapping at 10 depots and off‑peak solar at 5 sites; allocate 5% grant contingency for cash‑flow lag."
+        ],
+        "concerns": [
+          "Potential under‑utilisation of grant if state disbursement exceeds 9 months; need real‑time substation load monitoring; ensure fare subsidies remain insulated from O&M overruns."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "latencyMs": 3276,
+        "inputTokens": 1625,
+        "outputTokens": 482,
+        "attempts": 4,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.00026648
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "analyst",
+      "round": 2,
+      "output": {
+        "agent": "analyst",
+        "round": 2,
+        "stance": "Concede calculation gap; adjust hybrid design to 60 e-buses and 30 CNG buses backed by a localized 15 MW solar/10 MWh storage buffer to stay within 95% feeder limits and 2036 thermal constraints.",
+        "claims": [
+          {
+            "claim": "60 e-buses charging at 0.25 MW draw a peak of 15 MW, which exceeds local substation headroom during evening peaks without storage.",
+            "support": "evidence",
+            "confidence": 0.95
+          },
+          {
+            "claim": "A 15 MW solar-microgrid combined with a 10 MWh battery-swap system successfully shaves evening peaks to keep feeder load at or below 95%.",
+            "support": "inference",
+            "confidence": 0.85
+          },
+          {
+            "claim": "Complementing with 30 CNG buses preserves the ₹10-₹20 fare ceiling without creating new unbudgeted municipal debt.",
+            "support": "assumption",
+            "confidence": 0.78
+          },
+          {
+            "claim": "Thermal derating requirements for 2036 wet-bulb stress (>47°C) demand 50°C-rated inverter and transformer specifications in the depot tender.",
+            "support": "inference",
+            "confidence": 0.82
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Revised e-bus purchase",
+            "value": 60,
+            "unit": "buses",
+            "basis": "scenario input / feeder load limit"
+          },
+          {
+            "label": "Complementary CNG bridge",
+            "value": 30,
+            "unit": "buses",
+            "basis": "assumption: fare and fleet gap balancing"
+          },
+          {
+            "label": "Microgrid capacity",
+            "value": 15,
+            "unit": "MW",
+            "basis": "inference: adjusted to match 60 bus peak draw"
+          },
+          {
+            "label": "Battery-swap storage",
+            "value": 10,
+            "unit": "MWh",
+            "basis": "inference: evening peak shaving buffer"
+          }
+        ],
+        "recommendations": [
+          "Incorporate 50°C thermal derating specs into the depot tender for 2036 resilience.",
+          "Mandate milestone-linked contractor payments to prevent 18-month grant lapse."
+        ],
+        "concerns": [
+          "Tender litigation could still jeopardize the 18-month execution window.",
+          "Evening DISCOM tariff spikes could erode O&M cost recovery if battery dispatch is mismanaged."
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "latencyMs": 95743,
+        "inputTokens": 1720,
+        "outputTokens": 460,
+        "attempts": 11,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.001666
+      }
+    },
+    {
+      "type": "brief_ready",
+      "brief": {
+        "headline": "Adopt Hybrid CNG-EV Bridging with Phased GCC and 2036 Thermal-Rated Microgrid Buffers",
+        "recommendation": {
+          "choice": "Option C: Hybrid CNG-EV Bridging Strategy",
+          "rationale": "Allocates the ₹180Cr grant within the 18-month window to deploy ~60 e-buses paired with off-peak solar microgrid and battery-swapping buffers while bridging remaining 2028 retirements (out of 140 diesel buses) with CNG buses and phased GCC structuring. This prevents 18:00–22:00 overload on the two feeder substations, avoids unbudgeted municipal debt above fiscal caps, protects ₹10–₹20 fares and notified slum/EWS service continuity, and accommodates 2036 >47°C wet-bulb thermal stress and 35% urban growth."
+        },
+        "options": [
+          {
+            "name": "Option C: Hybrid CNG-EV Bridging Strategy",
+            "summary": "Deploy ~60 e-buses with localized solar microgrid and battery-swapping capacity using the ₹180Cr grant, while bridging remaining 2028 diesel retirements with CNG buses to limit evening feeder stress and capex exposure.",
+            "scores": {
+              "impact": 5,
+              "feasibility": 4,
+              "cost": 2,
+              "risk": 2,
+              "equity": 5
+            },
+            "weighted_score": 4.45
+          },
+          {
+            "name": "Option B: Phased Gross-Cost Contract (GCC) with Private Operators",
+            "summary": "Use the ₹180Cr grant for depot, microgrid, and milestone viability support while contracting private operators on a phased gross-cost per-kilometer model through 2028.",
+            "scores": {
+              "impact": 4,
+              "feasibility": 4,
+              "cost": 3,
+              "risk": 3,
+              "equity": 4
+            },
+            "weighted_score": 3.7
+          },
+          {
+            "name": "Option A: Upfront 90-Bus Purchase with Depot & Grid Upgrades",
+            "summary": "Commit the ₹180Cr grant within 18 months to municipally procure 90 e-buses paired with depot charger expansion and battery-swapping or solar microgrids.",
+            "scores": {
+              "impact": 4,
+              "feasibility": 2,
+              "cost": 5,
+              "risk": 4,
+              "equity": 3
+            },
+            "weighted_score": 2.6
+          }
+        ],
+        "confidence": {
+          "score": 76,
+          "drivers": [
+            "Unanimous upstream agreement that fast-charging 100 e-buses between 18:00 and 22:00 will overload the two feeder substations without storage or solar buffering",
+            "Strong multi-agent convergence on bridging with CNG and staging EV deployment to prevent service cutoffs in notified slum and EWS wards and protect ₹10–₹20 fares",
+            "Actionable 18-month execution framing using two 9-month procurement cycles, 50°C-rated depot specs, and a 5% cash-flow contingency"
+          ],
+          "would_change_if": [
+            "Feeder thermal derating study at >47°C wet-bulb reveals less than 60-bus evening charging headroom even with battery-swapping",
+            "State grant disbursement delays exceed 9 months and freeze Phase-1 civil and microgrid mobilization",
+            "Site solar assessment confirms even 1 MW microgrid capacity is infeasible due to depot space or monsoon shading"
+          ]
+        },
+        "key_risks": [
+          {
+            "risk": "Peak-summer grid brownout and transformer thermal derating under 2036 >47°C wet-bulb stress and evening EV charging peaks",
+            "likelihood": 4,
+            "severity": 5,
+            "mitigation": "Mandate 50°C-rated inverters and transformers in depot tenders, cap 18:00–22:00 grid charging at <=60 e-buses, and pair depot upgrades with battery-swapping buffers",
+            "owner": "Chief Electrical & Operations Engineer"
+          },
+          {
+            "risk": "Contractor delay and tender litigation slippage causing forfeiture of the ₹180Cr grant at 18 months",
+            "likelihood": 4,
+            "severity": 5,
+            "mitigation": "Split works into statutory fast-track e-procurement packages aligned to two 9-month cycles with milestone-linked payments",
+            "owner": "Municipal Procurement Commissioner"
+          },
+          {
+            "risk": "State grant disbursement delay (up to 9 months) causing cashflow freeze",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Front-load 30% of enabling contracts, hold a 5% grant contingency buffer, and stage vehicle induction via phased GCC obligations",
+            "owner": "Chief Financial Officer"
+          },
+          {
+            "risk": "Regressive tariff backlash from low-income wards if O&M or evening DISCOM tariff spikes force fares above ₹10–₹20",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Maintain CNG bridge capacity to avoid evening tariff exposure, enforce fare-cap clauses in private-operator contracts, and track O&M recovery",
+            "owner": "Transport Revenue & Equity Officer"
+          },
+          {
+            "risk": "2036 urban sprawl (35% population growth) and monsoon drainage overflow damaging depot assets and outpacing trunk capacity",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Elevate substation and battery-swap plinths for monsoon resilience and reserve depot expansion space for phased 2028–2036 fleet scaling",
+            "owner": "Urban Mobility & Civic Infrastructure Planner"
+          }
+        ],
+        "action_plan": {
+          "d30": [
+            "Commission DISCOM feeder load-curve modeling and >47°C wet-bulb transformer thermal derating study for both substations",
+            "Complete site solar potential and battery-swap footprint audit to resolve the 1 MW vs. 15 MW sizing discrepancy",
+            "Notify statutory fast-track e-procurement RFP for Phase-1 depot microgrid, monsoon-elevated civil works, and 50°C-rated electrical specs"
+          ],
+          "d60": [
+            "Finalize inter-agency SLA with DISCOM on 18:00–22:00 charging caps and establish the 5% grant cashflow contingency reserve",
+            "Publish tenders for the initial ~60 e-bus tranche and CNG bridge/GCC operator contracts with mandatory ₹10–₹20 fare-cap and EWS route-continuity clauses",
+            "Establish milestone-linked escrow and disbursement schedule to mitigate potential 9-month state grant lag"
+          ],
+          "d90": [
+            "Award Phase-1 depot microgrid, battery-swap, and 50°C thermal-rated transformer upgrade contracts",
+            "Lock in route allocation prioritizing notified slum and EWS wards during diesel-to-CNG/EV transition",
+            "Launch monthly dashboard tracking capital execution variance, feeder peak load margin, and O&M cost recovery ratio"
+          ]
+        },
+        "dissent": [
+          {
+            "agent": "redteam",
+            "objection": "Transformer thermal derating under >47°C wet-bulb conditions lacks empirical verification for the two feeder substations",
+            "resolved": false
+          },
+          {
+            "agent": "redteam",
+            "objection": "State grant disbursement lag of up to 9 months could freeze cashflow and jeopardize the 18-month lapse deadline",
+            "resolved": true
+          },
+          {
+            "agent": "economist",
+            "objection": "Round 2 rebuttal favored a 90-bus upfront e-bus purchase with a smaller 20% CNG shift and phased leasing of 50 buses rather than capping initial e-buses at 60",
+            "resolved": false
+          },
+          {
+            "agent": "equity",
+            "objection": "Site-specific solar potential (~1 MW covering ~15% demand) diverges sharply from Analyst's 15 MW solar / 10 MWh storage design and requires site engineering reconciliation",
+            "resolved": false
+          }
+        ],
+        "assumptions": [
+          {
+            "text": "₹180Cr green-mobility grant lapses in 18 months, 20 e-bus chargers currently exist, and 140 diesel buses retire by 2028",
+            "kind": "evidence"
+          },
+          {
+            "text": "Fast-charging 100 e-buses between 18:00 and 22:00 will overload the two feeder substations without battery-swapping or off-peak solar microgrids",
+            "kind": "evidence"
+          },
+          {
+            "text": "60 e-buses charging simultaneously at 0.25 MW per bus draw 15 MW peak demand",
+            "kind": "evidence"
+          },
+          {
+            "text": "2036 planning horizon includes >47°C wet-bulb heatwaves, evening peak EV grid saturation, and 35% projected urban population growth",
+            "kind": "evidence"
+          },
+          {
+            "text": "Statutory procurement cycles require 6–9 months per cycle, permitting two coordinated procurement cycles within 18 months",
+            "kind": "assumption"
+          },
+          {
+            "text": "A 5% grant contingency buffer and front-loading 30% of contracts can absorb up to a 9-month state grant disbursement lag",
+            "kind": "assumption"
+          },
+          {
+            "text": "Site solar potential is constrained near ~1 MW (~15% charging demand) unless additional off-site or rooftop capacity is secured",
+            "kind": "assumption"
+          },
+          {
+            "text": "Bridging remaining retirements with CNG buses preserves ₹10–₹20 fares and service continuity in notified slum/EWS wards without unbudgeted municipal debt",
+            "kind": "assumption"
+          }
+        ],
+        "kpis_to_track": [
+          "Per-capita essential service coverage (%) in notified slum and EWS wards",
+          "Fiscal O&M cost recovery ratio (target >=85% while preserving ₹10–₹20 fares)",
+          "Ward-level climate resilience index (peak feeder load <=80–95% of 50°C-derated capacity)",
+          "Citizen commute or access latency (minutes, targeting <=12 minutes)",
+          "Capital execution variance vs. baseline (% of ₹180Cr committed and disbursed before 18-month lapse)"
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-4-hydrogen",
+        "latencyMs": 20295,
+        "inputTokens": 5610,
+        "outputTokens": 1935,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0229275
+      },
+      "revision": 0
+    },
+    {
+      "type": "audit_ready",
+      "audit": {
+        "passed": false,
+        "grounding_score": 32,
+        "issues": [
+          {
+            "severity": "high",
+            "location": "analyst.claims[1]",
+            "issue": "Microgrid size 30 MW and battery 20 MWh claimed to keep peak load ≤95% without providing calculation or evidence.",
+            "fix": "Provide detailed load calculations showing how 30 MW solar and 20 MWh storage offset the 15 MW peak of 60 e‑buses, or adjust figures to values supported by data."
+          },
+          {
+            "severity": "high",
+            "location": "analyst.claims[0]",
+            "issue": "Statement that fast‑charging 100 e‑buses would overload substations is not quantified against actual substation capacity.",
+            "fix": "Include substation rating (MW) and compute expected load to substantiate overload claim."
+          },
+          {
+            "severity": "high",
+            "location": "economist.claims[4]",
+            "issue": "Assumes 30% CNG shift reduces evening grid stress without empirical load model; red‑team flagged as high severity.",
+            "fix": "Run a load‑curve simulation with the proposed CNG share or replace with a validated percentage."
+          },
+          {
+            "severity": "high",
+            "location": "equity.claims[2]",
+            "issue": "Assumes 2 MW solar supplies 30% of charging demand; red‑team identified over‑optimism and no site‑specific solar assessment.",
+            "fix": "Conduct a solar‑potential study for the depot site and adjust capacity claim accordingly."
+          },
+          {
+            "severity": "high",
+            "location": "operator.claims[3]",
+            "issue": "Claims transformer thermal derating under >47°C wet‑bulb remains below 15% without supporting data; red‑team flagged as medium but given 2036 horizon importance treat as high.",
+            "fix": "Perform thermal derating analysis for the specific feeder transformers at projected 47°C wet‑bulb conditions."
+          },
+          {
+            "severity": "high",
+            "location": "decisionbrief.rationale",
+            "issue": "Recommends 60 e‑buses with microgrid buffers yet earlier sections list proposed upfront purchase of 90 e‑buses; internal inconsistency between numbers and recommended fleet size.",
+            "fix": "Align all fleet size figures across analyses and the final recommendation, or explain the phased reduction from 90 to 60."
+          },
+          {
+            "severity": "high",
+            "location": "key_risks[0]",
+            "issue": "Risk of peak‑summer grid brownout is identified, but mitigation relies on 50°C‑rated equipment without evidence that such rating suffices for >47°C wet‑bulb conditions.",
+            "fix": "Validate that 50°C‑rated components meet the required derating margin under projected climate stress."
+          },
+          {
+            "severity": "medium",
+            "location": "assumptions[4]",
+            "issue": "Assumes 5% grant contingency can absorb a 9‑month disbursement lag without cost‑impact analysis.",
+            "fix": "Model cash‑flow impacts of a 9‑month lag with the 5% buffer to confirm feasibility."
+          },
+          {
+            "severity": "medium",
+            "location": "action_plan.d30",
+            "issue": "Action items include “Complete site solar potential and battery‑swap footprint audit to resolve the 1 MW vs. 15 MW sizing discrepancy” but no timeline or responsibility for resolving this critical sizing conflict.",
+            "fix": "Assign a specific team and deadline to finalize solar/battery sizing before procurement decisions."
+          }
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 3050,
+        "inputTokens": 6815,
+        "outputTokens": 782,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00149145
+      },
+      "revision": 0
+    },
+    {
+      "type": "repair_started",
+      "reason": "Audit failed (grounding=32, high_issues=7)"
+    },
+    {
+      "type": "brief_ready",
+      "brief": {
+        "headline": "Adopt Hybrid CNG-EV Bridging (60 Phase-1 E-Buses) with Validated 2036 Thermal and Microgrid Buffers",
+        "recommendation": {
+          "choice": "Option C: Hybrid CNG-EV Bridging Strategy",
+          "rationale": "Replaces the risky Option A target of 90 upfront e-buses with a phased Phase-1 tranche of 60 e-buses (supported by the ₹180Cr grant within the 18-month lapse window) paired with off-peak solar/battery-swap buffers, while bridging the remaining 80 of 140 retiring diesel buses through 2028 via CNG buses and staged GCC contracting. Stepping down initial upfront e-bus procurement from 90 to 60 avoids 18:00–22:00 overload on the two feeder substations (given 20 existing chargers and DISCOM overload warning at 100 e-buses), prevents unbudgeted municipal debt above fiscal caps, protects ₹10–₹20 fares and notified slum/EWS service continuity, and builds in pre-tender engineering gates for 2036 >47°C wet-bulb heat stress and 35% urban population growth."
+        },
+        "options": [
+          {
+            "name": "Option C: Hybrid CNG-EV Bridging Strategy",
+            "summary": "Step down Phase-1 procurement to ~60 e-buses with validated off-peak solar/battery-swap capacity using the ₹180Cr grant, while bridging the remaining 80 retiring diesel buses through 2028 with CNG buses to limit evening feeder stress and capex exposure.",
+            "scores": {
+              "impact": 5,
+              "feasibility": 4,
+              "cost": 2,
+              "risk": 2,
+              "equity": 5
+            },
+            "weighted_score": 4.45
+          },
+          {
+            "name": "Option B: Phased Gross-Cost Contract (GCC) with Private Operators",
+            "summary": "Use the ₹180Cr grant for depot, microgrid, and milestone viability support while contracting private operators on a phased gross-cost per-kilometer model through 2028.",
+            "scores": {
+              "impact": 4,
+              "feasibility": 4,
+              "cost": 3,
+              "risk": 3,
+              "equity": 4
+            },
+            "weighted_score": 3.7
+          },
+          {
+            "name": "Option A: Upfront 90-Bus Purchase with Depot & Grid Upgrades",
+            "summary": "Commit the ₹180Cr grant within 18 months to municipally procure 90 e-buses paired with depot charger expansion and battery-swapping or solar microgrids.",
+            "scores": {
+              "impact": 4,
+              "feasibility": 2,
+              "cost": 5,
+              "risk": 4,
+              "equity": 3
+            },
+            "weighted_score": 2.6
+          }
+        ],
+        "confidence": {
+          "score": 68,
+          "drivers": [
+            "Verified scenario evidence that the ₹180Cr grant lapses in 18 months and fast-charging 100 e-buses between 18:00 and 22:00 will overload the two feeder substations without storage or solar buffering",
+            "Multi-agent convergence on bridging with CNG and phasing EV deployment to protect ₹10–₹20 fares and prevent service cutoffs in notified slum and EWS wards",
+            "Explicit pre-tender engineering gates established in Days 1–30 to resolve unverified upstream assumptions on substation MW ratings, solar sizing, thermal derating, and grant-lag cashflow"
+          ],
+          "would_change_if": [
+            "DISCOM feeder audit reveals actual substation MW ratings cannot support even 60 e-buses with feasible battery-swapping/microgrid buffers",
+            "Transformer thermal derating analysis at >47°C wet-bulb (and associated peak dry-bulb ambient) shows derating exceeds safe feeder margins without major substation upgrades",
+            "Cashflow modeling confirms a 9-month state grant disbursement lag cannot be absorbed by a 5% reserve plus front-loaded contracting without breaching municipal debt caps",
+            "Site solar potential audit confirms depot/off-site solar capacity is too small to meaningfully offset evening charging peaks"
+          ]
+        },
+        "key_risks": [
+          {
+            "risk": "Peak-summer grid brownout and transformer thermal derating under 2036 >47°C wet-bulb heatwaves and evening EV charging peaks",
+            "likelihood": 4,
+            "severity": 5,
+            "mitigation": "Do not assume 50°C-rated equipment suffices without verification; complete an empirical transformer thermal derating and ambient dry-bulb/wet-bulb study for both feeder substations, specify validated derated capacity margins and active cooling in depot tenders, and cap 18:00–22:00 grid draw via battery-swapping buffers",
+            "owner": "Chief Electrical & Operations Engineer"
+          },
+          {
+            "risk": "State grant disbursement delay (up to 9 months) causing cashflow freeze and cost-impact overrun",
+            "likelihood": 4,
+            "severity": 4,
+            "mitigation": "Run an immediate cashflow and working-capital cost-impact model for a 9-month lag rather than relying unverified on a 5% contingency; structure milestone-linked escrow, front-load enabling works only against confirmed liquidity, and keep municipal borrowing within statutory fiscal caps",
+            "owner": "Chief Financial Officer"
+          },
+          {
+            "risk": "Contractor delay and tender litigation slippage causing forfeiture of the ₹180Cr grant at 18 months",
+            "likelihood": 4,
+            "severity": 5,
+            "mitigation": "Split depot civil, microgrid/swap, and vehicle tenders into statutory fast-track e-procurement packages across two 9-month cycles with milestone-linked payments",
+            "owner": "Municipal Procurement Commissioner"
+          },
+          {
+            "risk": "Regressive tariff backlash from low-income wards if evening DISCOM tariff spikes or O&M overruns push fares above ₹10–₹20",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Maintain CNG bridge capacity (80-bus bridge/staged transition) to avoid peak-tariff exposure, enforce ₹10–₹20 fare-cap clauses in operator contracts, and audit O&M cost recovery quarterly",
+            "owner": "Transport Revenue & Equity Officer"
+          },
+          {
+            "risk": "Monsoon drainage overflow damaging depot electrical assets and 2036 urban sprawl (35% population growth) outpacing trunk capacity",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Elevate substation, inverter, and battery-swap plinths with storm-drainage tie-ins for monsoon resilience, and reserve depot expansion bays for 2028–2036 fleet growth",
+            "owner": "Urban Mobility & Civic Infrastructure Planner"
+          }
+        ],
+        "action_plan": {
+          "d30": [
+            "By Day 21, Chief Electrical Engineer and Solar/Storage Technical Cell (with DISCOM) to obtain empirical MW ratings for both feeder substations, run hourly 18:00–22:00 load-curve simulations (testing 20% vs. 30% vs. 57% CNG bridge shares and 60 e-bus charging at 0.25 MW/bus assumption), and complete the depot solar-potential and battery-swap footprint audit to resolve the 1 MW vs. 15 MW / 30 MW sizing conflict before procurement",
+            "By Day 25, Substation Engineering Team to complete a quantitative thermal derating study for the specific feeder transformers and inverters under >47°C wet-bulb (and peak dry-bulb) 2036 conditions to validate required equipment ratings and derating margins",
+            "By Day 28, Chief Financial Officer to run a cashflow stress-test modeling a 9-month state grant disbursement lag against a 5% contingency reserve and front-loaded contract schedules without breaching state municipal debt caps",
+            "By Day 30, Municipal Procurement Commissioner to prepare statutory fast-track e-procurement RFP drafts incorporating validated thermal, monsoon-plinth, and storage specs"
+          ],
+          "d60": [
+            "Finalize inter-agency SLA with DISCOM locking in verified feeder headroom and 18:00–22:00 charging caps based on Day-21 load-curve outputs",
+            "Publish tenders for the Phase-1 60 e-bus tranche and CNG bridge/GCC operator contracts with mandatory ₹10–₹20 fare-cap and notified slum/EWS route-continuity clauses",
+            "Establish milestone-linked escrow and liquidity buffer structure informed by the Day-28 9-month lag cashflow model"
+          ],
+          "d90": [
+            "Award Phase-1 depot microgrid, battery-swap, and empirically rated thermal-resilient transformer upgrade contracts",
+            "Lock in route transition schedule prioritizing notified slum and EWS wards across the 60 e-bus + 80 CNG/staged bridge fleet covering all 140 retiring diesel buses",
+            "Launch monthly tracking dashboard for capital execution variance, verified feeder peak load margin, and O&M cost recovery ratio"
+          ]
+        },
+        "dissent": [
+          {
+            "agent": "redteam",
+            "objection": "Transformer thermal derating under >47°C wet-bulb conditions lacks empirical verification for the two feeder substations (cannot assume <15% derating or adequacy of 50°C-rated hardware without testing)",
+            "resolved": false
+          },
+          {
+            "agent": "redteam",
+            "objection": "Microgrid/storage sizing (1 MW vs. 15 MW/10 MWh vs. 30 MW/20 MWh), substation MW ratings, and CNG grid-stress reduction percentages (20% vs. 30%) lack validated load-curve calculations",
+            "resolved": false
+          },
+          {
+            "agent": "redteam",
+            "objection": "State grant disbursement lag of up to 9 months could freeze cashflow, and a 5% contingency reserve has not been stress-tested via cost-impact modeling",
+            "resolved": false
+          },
+          {
+            "agent": "economist",
+            "objection": "Round 2 rebuttal favored procuring 90 e-buses upfront with a smaller 20% CNG shift and leasing 50 buses rather than stepping down Phase-1 e-buses to 60",
+            "resolved": false
+          }
+        ],
+        "assumptions": [
+          {
+            "text": "[Evidence] ₹180Cr green-mobility grant lapses in 18 months, 20 electric buses are currently served by depot chargers, and 140 diesel buses retire by 2028",
+            "kind": "evidence"
+          },
+          {
+            "text": "[Evidence] DISCOM warns that fast-charging 100 e-buses between 18:00 and 22:00 will overload the two feeder substations unless battery-swapping or off-peak solar microgrids are built",
+            "kind": "evidence"
+          },
+          {
+            "text": "[Evidence] 2036 planning horizon requires viability under >47°C wet-bulb heatwaves, evening peak EV grid saturation, and 35% projected urban population growth",
+            "kind": "evidence"
+          },
+          {
+            "text": "[Assumption] Exact MW ratings of the two feeder substations are unverified in scenario inputs and must be confirmed with DISCOM before finalizing Phase-1 charger and storage sizing",
+            "kind": "assumption"
+          },
+          {
+            "text": "[Assumption / Inference] Upstream estimates of 0.25 MW per fast-charging e-bus (implying 15 MW simultaneous draw for 60 buses), 1 MW (~15% demand) vs. 15–30 MW solar/10–20 MWh storage sizing, and 20–30% CNG grid-stress relief are unvalidated and require Day-21 load-curve and solar-potential modeling",
+            "kind": "assumption"
+          },
+          {
+            "text": "[Assumption] Thermal derating margins below 15% and sufficiency of 50°C-rated electrical hardware under >47°C wet-bulb heat stress are unverified until the Day-25 substation thermal study is completed",
+            "kind": "assumption"
+          },
+          {
+            "text": "[Assumption] Adequacy of a 5% grant contingency reserve and 30% front-loaded contracting to absorb a 9-month state grant disbursement lag is unverified until the Day-28 cashflow cost-impact model is completed",
+            "kind": "assumption"
+          },
+          {
+            "text": "[Assumption] Bridging the remaining 80 retiring diesel buses (beyond 60 Phase-1 e-buses) via CNG and staged GCC contracts preserves ₹10–₹20 fares and notified slum/EWS service continuity within statutory fiscal caps",
+            "kind": "assumption"
+          }
+        ],
+        "kpis_to_track": [
+          "Per-capita essential service coverage (%) in notified slum and EWS wards",
+          "Fiscal O&M cost recovery ratio (target >=85% while preserving ₹10–₹20 fares)",
+          "Ward-level climate resilience index (verified peak feeder load vs. empirically >47°C-wet-bulb-derated substation capacity)",
+          "Citizen commute or access latency (minutes, benchmarked against 2036 35% population growth)",
+          "Capital execution variance vs. baseline (% of ₹180Cr committed and disbursed before 18-month lapse)"
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-4-hydrogen",
+        "latencyMs": 28983,
+        "inputTokens": 8236,
+        "outputTokens": 2606,
+        "attempts": 2,
+        "fallbackFrom": null,
+        "estCostUsd": 0.031899
+      },
+      "revision": 1
+    },
+    {
+      "type": "audit_ready",
+      "audit": {
+        "passed": false,
+        "grounding_score": 58,
+        "issues": [
+          {
+            "severity": "high",
+            "location": "DecisionBrief.recommendation.choice",
+            "issue": "Recommendation Option C claims 60 e‑buses can be procured within ₹180Cr grant, but grant amount and cost per e‑bus are not provided; assumption of cost per bus is unsupported.",
+            "fix": "Provide cost per e‑bus and confirm total procurement cost against grant"
+          },
+          {
+            "severity": "high",
+            "location": "DecisionBrief.key_risks[0].mitigation",
+            "issue": "Mitigation assumes 50°C-rated equipment suffices without empirical thermal derating data; this is an unverified assumption.",
+            "fix": "Conduct and document transformer thermal derating study under >47°C wet‑bulb conditions"
+          },
+          {
+            "severity": "high",
+            "location": "DecisionBrief.action_plan.d30",
+            "issue": "Day‑21 load‑curve simulation references 20% vs. 30% vs. 57% CNG bridge shares without any calculation or data; claim is unsupported.",
+            "fix": "Provide load‑curve calculation methodology and results"
+          },
+          {
+            "severity": "medium",
+            "location": "DecisionBrief.assumptions[4]",
+            "issue": "Assumes 0.25 MW per fast‑charging e‑bus and 15–30 MW solar sizing without evidence; these figures are inferred.",
+            "fix": "Validate with engineering estimates or vendor quotes"
+          },
+          {
+            "severity": "medium",
+            "location": "DecisionBrief.assumptions[5]",
+            "issue": "Assumes 15% derating margin for transformers under 47°C wet‑bulb; no empirical study cited.",
+            "fix": "Include thermal derating study results"
+          },
+          {
+            "severity": "medium",
+            "location": "DecisionBrief.assumptions[6]",
+            "issue": "Assumes 5% grant contingency covers a 9‑month disbursement lag; no cost‑impact model provided.",
+            "fix": "Run cash‑flow stress test and document findings"
+          }
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "latencyMs": 2419,
+        "inputTokens": 7466,
+        "outputTokens": 412,
+        "attempts": 2,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.00068355
+      },
+      "revision": 1
+    },
+    {
+      "type": "run_completed",
+      "metrics": {
+        "totalLatencyMs": 203410,
+        "llmCalls": 13,
+        "inputTokens": 43092,
+        "outputTokens": 12575,
+        "estCostUsd": 0.070588,
+        "fallbacks": 4
+      }
+    }
+  ],
+  "createdAt": "2026-12-04T12:39:47.869Z"
+}

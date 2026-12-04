@@ -33,6 +33,7 @@ export interface RunCouncilInput {
   mode?: "live" | "replay" | "mock";
   onEvent?: (event: RunEvent) => void;
   signal?: AbortSignal;
+  wallTimeMs?: number;
 }
 
 export interface RunCouncilResult {
@@ -162,7 +163,7 @@ export async function runCouncil(
   const budget = createBudget(MAX_COUNCIL_LLM_CALLS);
   const { signal, cleanup } = createLinkedSignal(
     input.signal,
-    MAX_COUNCIL_WALL_TIME_MS
+    input.wallTimeMs ?? MAX_COUNCIL_WALL_TIME_MS
   );
 
   let hasPartialOutput = false;

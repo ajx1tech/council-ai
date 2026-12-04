@@ -273,7 +273,7 @@ function selectRebuttalTargets(
 
   const ranked = [...scores.entries()]
     .sort((a, b) => b[1] - a[1])
-    .slice(0, 3)
+    .slice(0, 2)
     .map(([agent]) => ({
       output: available.get(agent)!,
       critiques: targetedCritiques.get(agent) ?? critiques,
@@ -290,7 +290,7 @@ function selectRebuttalTargets(
 }
 
 /**
- * Stage 4: Runs targeted Round 2 specialist rebuttals in parallel (tier: fast, max 3).
+ * Stage 4: Runs targeted Round 2 specialist rebuttals in parallel (tier: fast, max 2).
  */
 export async function runRebuttalsRound2(
   input: {

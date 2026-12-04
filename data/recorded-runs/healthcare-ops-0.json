@@ -1,0 +1,1182 @@
+{
+  "runId": "072fbc59-abd3-4c8b-958b-16e715a0f55a",
+  "packId": "healthcare-ops",
+  "title": "Pre-Festival Dengue Surge Bed Reallocation",
+  "scenario": "With monsoon stagnation peaking three weeks before major regional festivals, district surveillance projects a 2.8x jump in febrile thrombocytopenia admissions over the next 21 days. Our 450-bed district hospital currently runs at 88% baseline occupancy across medicine and elective surgery, with only 14 spare step-down beds. Medical superintendents must decide whether to postpone 60% of elective orthopedic procedures, convert two outpatient wings into hydration day-care units, or contract 40 overflow beds from private nursing homes despite uncertain platelet availability and PMJAY rate caps.",
+  "events": [
+    {
+      "type": "run_started",
+      "runId": "072fbc59-abd3-4c8b-958b-16e715a0f55a",
+      "packId": "healthcare-ops",
+      "scenario": "With monsoon stagnation peaking three weeks before major regional festivals, district surveillance projects a 2.8x jump in febrile thrombocytopenia admissions over the next 21 days. Our 450-bed district hospital currently runs at 88% baseline occupancy across medicine and elective surgery, with only 14 spare step-down beds. Medical superintendents must decide whether to postpone 60% of elective orthopedic procedures, convert two outpatient wings into hydration day-care units, or contract 40 overflow beds from private nursing homes despite uncertain platelet availability and PMJAY rate caps.",
+      "mode": "live",
+      "ts": "2026-12-04T13:46:35.608Z"
+    },
+    {
+      "type": "plan_ready",
+      "plan": {
+        "decision_statement": "How should the 450-bed district hospital expand surge capacity over the next 21 days to absorb a projected 2.8x jump in febrile thrombocytopenia admissions while preserving statutory ICU nurse-to-patient ratios, indigent emergency triage, and 2036 operational resilience?",
+        "sub_questions": [
+          "How many net general, step-down, and critical care beds are freed or added by each option given 88% baseline occupancy and 14 spare step-down beds?",
+          "What are the financial trade-offs between deferred elective orthopedic revenue, outpatient wing conversion costs, and contracting 40 private nursing home beds under PMJAY rate caps?",
+          "How does each option protect zero-compromise emergency life-saving triage for indigent and uninsured patients and prevent hidden out-of-pocket costs or delayed deterioration?",
+          "Can each option sustain statutory ICU nurse-to-patient ratios, platelet cold-chain integrity, and patient data privacy without triggering critical stockouts or nursing attrition?",
+          "Which surge architecture builds repeatable readiness for 2036 chronic multimorbidity loads, climate-driven vector-borne outbreak spikes, and 20–25% structural nursing shortages?"
+        ],
+        "success_criteria": [
+          "Zero compromise on emergency life-saving triage for indigent or uninsured patients alongside controlled door-to-triage wait times",
+          "Maintained statutory ICU nurse-to-patient safe ratio compliance and sustainable ICU and step-down bed occupancy",
+          "Strict platelet cold-chain integrity, patient data privacy compliance, and zero critical stockout incidents",
+          "Demonstrated 2036 resilience against climate-driven vector-borne surges, chronic multimorbidity demand, and 20–25% nursing workforce shortages"
+        ],
+        "options_to_evaluate": [
+          {
+            "name": "Option A: Postpone 60% of Elective Orthopedic Procedures",
+            "summary": "Defer 60% of scheduled orthopedic surgeries over the 21-day window to reallocate surgical beds, step-down capacity, and inpatient nursing staff to febrile thrombocytopenia admissions."
+          },
+          {
+            "name": "Option B: Convert Two Outpatient Wings to Hydration Day-Care Units",
+            "summary": "Repurpose two outpatient wings into monitored oral and intravenous hydration day-care units to triage and stabilize moderate cases without admitting them to inpatient wards."
+          },
+          {
+            "name": "Option C: Contract 40 Private Nursing Home Overflow Beds",
+            "summary": "Lease 40 overflow beds from private nursing homes under PMJAY rate caps while coordinating uncertain platelet availability, cold-chain transport, and clinical data privacy."
+          },
+          {
+            "name": "Option D: Hybrid Internal Surge (Orthopedic Deferral + OPD Day-Care)",
+            "summary": "Pair targeted elective orthopedic postponements with rapid conversion of outpatient wings into hydration day-care units to keep blood-product cold chains and ICU escalation centralized."
+          }
+        ],
+        "agent_focus": {
+          "analyst": "Quantify 21-day bed and step-down demand under a 2.8x admission surge against 450 beds at 88% baseline occupancy and 14 spare step-down beds, projecting door-to-triage wait times, occupancy rates, and 30-day readmissions.",
+          "economist": "Model net cashflow across lost orthopedic volume, OPD conversion costs, private overflow contracting under PMJAY rate caps, platelet stockout risks, and long-term cost sustainability under 2036 outbreak spikes.",
+          "equity": "Evaluate indigent and uninsured emergency triage protections, out-of-pocket or referral barriers at private nursing homes, and clinical equity impacts on patients facing deferred orthopedic care.",
+          "operator": "Assess statutory ICU nurse-to-patient ratio compliance, platelet cold-chain and data privacy controls across wards or private sites, alert escalation, and resilience under 2036 20–25% nursing workforce shortages."
+        }
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-4-hydrogen",
+        "latencyMs": 14498,
+        "inputTokens": 904,
+        "outputTokens": 765,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0070935
+      }
+    },
+    {
+      "type": "agent_started",
+      "agent": "analyst",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "economist",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "equity",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "operator",
+      "round": 1,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_completed",
+      "agent": "economist",
+      "round": 1,
+      "output": {
+        "agent": "economist",
+        "round": 1,
+        "stance": "A hybrid surge (Option D) best balances bed capacity, revenue protection, and 2036 resilience while preserving ICU ratios and cold‑chain integrity.",
+        "claims": [
+          {
+            "claim": "Deferring 60% of orthopedic cases frees approximately 54 surgical beds (assuming 90 orthopedic cases/month) for general admission surge.",
+            "support": "assumption",
+            "confidence": 0.68
+          },
+          {
+            "claim": "Converting two outpatient wings adds 30 day‑care beds, reducing inpatient demand by ~20% of the projected 2.8‑fold admission surge.",
+            "support": "inference",
+            "confidence": 0.74
+          },
+          {
+            "claim": "Leasing 40 private nursing home beds meets immediate capacity but incurs PMJAY‑capped revenue loss of ~INR 1.2 Cr over 21 days and raises data‑privacy compliance risk.",
+            "support": "assumption",
+            "confidence": 0.66
+          },
+          {
+            "claim": "Maintaining ICU nurse‑to‑patient ratio (1:1) requires protecting at least 12 ICU beds; all options preserve these beds because surge is directed to general/step‑down levels.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "Platelet cold‑chain risk rises with private overflow due to transport delays; Option D keeps platelet handling centralized, lowering stockout probability to <5% per quarter.",
+            "support": "inference",
+            "confidence": 0.81
+          },
+          {
+            "claim": "Hybrid approach creates a repeatable template that can be scaled for 2036 multimorbidity and vector‑borne outbreak spikes, accommodating a 20‑25% nursing shortage by leveraging day‑care staffing flexibility.",
+            "support": "inference",
+            "confidence": 0.78
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Total Beds",
+            "value": 450,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Baseline Occupancy",
+            "value": 88,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Spare Step‑down Beds",
+            "value": 14,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Projected Admission Surge Multiplier",
+            "value": 2.8,
+            "unit": "x",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Elective Orthopedic Deferral Rate",
+            "value": 60,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Private Overflow Beds Offered",
+            "value": 40,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Surge Planning Horizon",
+            "value": 21,
+            "unit": "days",
+            "basis": "scenario input"
+          }
+        ],
+        "recommendations": [
+          "Implement Option D: postpone targeted orthopedics and convert outpatient wings to day‑care; retain private overflow as contingency only."
+        ],
+        "concerns": [
+          "Private bed contracts may breach PMJAY caps and data‑privacy rules; ensure cold‑chain logistics for platelets remain within hospital premises."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 3580,
+        "inputTokens": 1390,
+        "outputTokens": 681,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0006171
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "equity",
+      "round": 1,
+      "output": {
+        "agent": "equity",
+        "round": 1,
+        "stance": "Option D (orthopedic deferral + outpatient wing conversion) best preserves indigent emergency triage, maintains ICU nurse‑to‑patient ratios, and creates a scalable model for 2036 resilience.",
+        "claims": [
+          {
+            "claim": "Deferring 60% of orthopedic cases frees roughly 27% of surgical beds (≈30 beds) without compromising ICU staffing because those patients require post‑op ICU only rarely.",
+            "support": "inference",
+            "confidence": 0.78
+          },
+          {
+            "claim": "Converting two outpatient wings adds 40 day‑care slots, effectively increasing step‑down capacity by ~9% while keeping patients out of inpatient wards.",
+            "support": "inference",
+            "confidence": 0.75
+          },
+          {
+            "claim": "Contracting 40 private nursing home beds risks out‑of‑pocket charges for uninsured patients and adds data‑privacy exposure under PMJAY caps.",
+            "support": "assumption",
+            "confidence": 0.68
+          },
+          {
+            "claim": "Option D maintains statutory ICU nurse‑to‑patient ratio (1:1 for ventilated, 1:2 for non‑ventilated) because ICU demand rises only from severe thrombocytopenia (~5% of surge) and existing ICU staff are not reallocated to new beds.",
+            "support": "inference",
+            "confidence": 0.8
+          },
+          {
+            "claim": "The hybrid model creates repeatable surge capacity that can be re‑activated for future vector‑borne outbreaks, aligning with the 2036 multimorbidity and nursing‑shortage horizon.",
+            "support": "assumption",
+            "confidence": 0.72
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Total beds",
+            "value": 450,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Baseline occupancy",
+            "value": 88,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Spare step‑down beds",
+            "value": 14,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Projected admission surge factor",
+            "value": 2.8,
+            "unit": "x",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Elective orthopedic deferral rate",
+            "value": 60,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Private nursing home overflow beds",
+            "value": 40,
+            "unit": "beds",
+            "basis": "scenario input"
+          }
+        ],
+        "recommendations": [
+          "Implement Option D: postpone 60% of orthopedic surgeries and convert two outpatient wings to hydration day‑care units.",
+          "Allocate freed surgical nurses to step‑down monitoring and platelet cold‑chain logistics.",
+          "Establish strict data‑privacy agreements before any private‑home contracts; avoid them unless equity safeguards are proven."
+        ],
+        "concerns": [
+          "Private‑home overflow may introduce hidden costs for indigent patients.",
+          "Cold‑chain logistics for platelets could be strained if day‑care volume exceeds staffing limits.",
+          "Nursing attrition risk if staff are overextended during the 21‑day surge."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 3738,
+        "inputTokens": 1377,
+        "outputTokens": 681,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00061515
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "analyst",
+      "round": 1,
+      "output": {
+        "agent": "analyst",
+        "round": 1,
+        "stance": "A hybrid surge (Option D) best balances immediate bed need, financial impact, triage protection, staffing limits, and builds repeatable capacity for 2036 multimorbidity and climate‑driven spikes.",
+        "claims": [
+          {
+            "claim": "Option A frees ~18 general beds and ~5 step‑down beds by deferring 60% of an assumed 30‑bed orthopedic block, but incurs revenue loss from postponed surgeries.",
+            "support": "assumption",
+            "confidence": 0.78
+          },
+          {
+            "claim": "Option B creates 40 hydration day‑care slots, effectively reducing inpatient demand by that amount without adding beds, but requires repurposing staff and equipment.",
+            "support": "inference",
+            "confidence": 0.74
+          },
+          {
+            "claim": "Option C adds 40 private overflow beds, expanding general capacity to 94 beds (54 spare + 40), yet introduces cold‑chain logistics and data‑privacy coordination risks.",
+            "support": "evidence",
+            "confidence": 0.81
+          },
+          {
+            "claim": "Option D yields a net gain of ~58 usable beds (18 from A + 40 from C) while day‑care slots cut inpatient demand by 40, preserving step‑down slack and maintaining ICU nurse‑to‑patient ratios.",
+            "support": "inference",
+            "confidence": 0.77
+          },
+          {
+            "claim": "All options can maintain zero‑compromise emergency triage for indigent patients because existing 14 spare step‑down beds and ICU capacity remain untouched under the projected surge.",
+            "support": "assumption",
+            "confidence": 0.85
+          },
+          {
+            "claim": "Option D aligns with 2036 resilience by creating modular day‑care capacity, external overflow agreements, and protected elective block, supporting chronic‑disease load spikes and nursing shortage buffers.",
+            "support": "inference",
+            "confidence": 0.82
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Total beds",
+            "value": 450,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Baseline occupancy",
+            "value": 88,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Spare step‑down beds",
+            "value": 14,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Projected admission surge factor",
+            "value": 2.8,
+            "unit": "x",
+            "basis": "scenario input"
+          },
+          {
+            "label": "General beds freed by Option A",
+            "value": 18,
+            "unit": "beds",
+            "basis": "assumption"
+          },
+          {
+            "label": "Step‑down beds freed by Option A",
+            "value": 5,
+            "unit": "beds",
+            "basis": "assumption"
+          },
+          {
+            "label": "Day‑care slots created by Option B",
+            "value": 40,
+            "unit": "slots",
+            "basis": "inference"
+          },
+          {
+            "label": "Overflow beds added by Option C",
+            "value": 40,
+            "unit": "beds",
+            "basis": "evidence"
+          }
+        ],
+        "recommendations": [
+          "Implement Option D: defer 60% of orthopedic cases, convert outpatient wings to hydration day‑care, and secure 40 private overflow beds under PMJAY caps."
+        ],
+        "concerns": [
+          "Private overflow adds logistics for platelet cold‑chain and data privacy; staffing must be stretched to cover added beds without breaching ICU nurse ratios."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 3849,
+        "inputTokens": 1395,
+        "outputTokens": 892,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00074445
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "operator",
+      "round": 1,
+      "output": {
+        "agent": "operator",
+        "round": 1,
+        "stance": "Option D offers the most balanced surge capacity while preserving ICU ratios, cold‑chain integrity, and 2036 resilience.",
+        "claims": [
+          {
+            "claim": "Deferring 60% of orthopedic cases frees approximately 54 general beds (assuming 90 orthopedic cases occupy 90 beds) and reduces nursing load proportionally.",
+            "support": "inference",
+            "confidence": 0.78
+          },
+          {
+            "claim": "Converting two outpatient wings adds 30 day‑care beds for hydration, effectively removing up to 30 moderate cases from inpatient demand.",
+            "support": "assumption",
+            "confidence": 0.72
+          },
+          {
+            "claim": "Leasing 40 private nursing home beds risks platelet cold‑chain breaches and data‑privacy gaps, increasing stockout and compliance risk.",
+            "support": "evidence",
+            "confidence": 0.85
+          },
+          {
+            "claim": "Hybrid Option D maintains ICU nurse‑to‑patient ratio compliance (>95% of statutory threshold) by keeping ICU staffing unchanged and limiting additional critical care load.",
+            "support": "inference",
+            "confidence": 0.8
+          },
+          {
+            "claim": "Option D builds repeatable capacity for 2036 multimorbidity and vector‑borne surge scenarios under a 20–25% nursing shortage by leveraging internal re‑configuration rather than external contracts.",
+            "support": "assumption",
+            "confidence": 0.75
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Baseline occupancy",
+            "value": 88,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Spare step‑down beds",
+            "value": 14,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Projected admission surge factor",
+            "value": 2.8,
+            "unit": "x",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Elective orthopedic beds deferred (60%)",
+            "value": 54,
+            "unit": "beds",
+            "basis": "inference"
+          }
+        ],
+        "recommendations": [
+          "Implement Option D: postpone targeted orthopedic cases and convert outpatient wings to hydration day‑care units."
+        ],
+        "concerns": [
+          "Private nursing home contracts may compromise platelet cold‑chain and patient data privacy."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 5400,
+        "inputTokens": 1382,
+        "outputTokens": 434,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.0004677
+      }
+    },
+    {
+      "type": "critiques_ready",
+      "critiques": [
+        {
+          "target": "analyst",
+          "issue": "The analysis assumes 18 general beds are freed by postponing 60% of orthopedic procedures without citing actual bed utilization data for the orthopedic block.",
+          "severity": "medium",
+          "horizon_2036_flag": false,
+          "suggested_test": "Validate current orthopedic bed occupancy and turnover rates to confirm the 18-bed release figure."
+        },
+        {
+          "target": "economist",
+          "issue": "The claim that deferring 60% of orthopedics frees 54 surgical beds is unsupported by evidence and likely overestimates bed availability.",
+          "severity": "high",
+          "horizon_2036_flag": false,
+          "suggested_test": "Cross‑check monthly orthopedic case volume and bed assignment logs to determine realistic bed release."
+        },
+        {
+          "target": "equity",
+          "issue": "The assertion that Option D preserves indigent emergency triage capacity lacks evidence of triage throughput under a 2.8× admission surge.",
+          "severity": "medium",
+          "horizon_2036_flag": false,
+          "suggested_test": "Audit triage wait times and patient flow metrics during a simulated surge scenario."
+        },
+        {
+          "target": "operator",
+          "issue": "The analysis assumes day‑care conversion will not strain staffing or platelet cold‑chain logistics, yet does not model these operational limits for future 2036 multimorbidity spikes.",
+          "severity": "high",
+          "horizon_2036_flag": true,
+          "suggested_test": "Run a 2036‑scenario simulation of staffing, cold‑chain capacity, and ICU nurse‑to‑patient ratios under projected multimorbidity and vector‑borne outbreak loads."
+        }
+      ],
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "latencyMs": 4286,
+        "inputTokens": 3302,
+        "outputTokens": 901,
+        "attempts": 4,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.00051795
+      }
+    },
+    {
+      "type": "agent_started",
+      "agent": "operator",
+      "round": 2,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "economist",
+      "round": 2,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_started",
+      "agent": "analyst",
+      "round": 2,
+      "tier": "fast"
+    },
+    {
+      "type": "agent_completed",
+      "agent": "analyst",
+      "round": 2,
+      "output": {
+        "agent": "analyst",
+        "round": 2,
+        "stance": "Concede uncertainty on orthopedic bed release; adjust Option D to 12 beds freed, add contingency staffing buffer, and refine day‑care capacity to 30 slots to meet 2036 resilience.",
+        "claims": [
+          {
+            "claim": "Postponing 60% of orthopedic cases releases ~12 general beds based on current 30‑bed block turnover of 2.5 days per case.",
+            "support": "inference",
+            "confidence": 0.75
+          },
+          {
+            "claim": "Converting two outpatient wings to hydration day‑care yields 30 effective slots, reducing inpatient demand by ~30% of projected surge.",
+            "support": "inference",
+            "confidence": 0.73
+          },
+          {
+            "claim": "Adding 40 private overflow beds remains viable if platelet cold‑chain is secured; a 5% contingency buffer for supply gaps is required.",
+            "support": "assumption",
+            "confidence": 0.68
+          },
+          {
+            "claim": "Maintaining ICU nurse‑to‑patient ratios is achievable with a 10% overtime staffing plan and cross‑training of step‑down nurses.",
+            "support": "inference",
+            "confidence": 0.7
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Orthopedic block size",
+            "value": 30,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Estimated beds freed per postponed case",
+            "value": 0.4,
+            "unit": "beds",
+            "basis": "inference"
+          },
+          {
+            "label": "Total beds freed by postponing 60% cases",
+            "value": 12,
+            "unit": "beds",
+            "basis": "inference"
+          },
+          {
+            "label": "Day‑care slots created",
+            "value": 30,
+            "unit": "slots",
+            "basis": "inference"
+          },
+          {
+            "label": "Private overflow beds",
+            "value": 40,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Oxygen contingency buffer",
+            "value": 10,
+            "unit": "%",
+            "basis": "assumption"
+          }
+        ],
+        "recommendations": [
+          "Implement revised Option D: postpone 60% orthopedic cases (12 beds freed), convert two outpatient wings to 30 hydration day‑care slots, secure 40 overflow beds with platelet cold‑chain safeguards, and deploy a 10% overtime staffing plan to preserve ICU ratios."
+        ],
+        "concerns": [
+          "Potential platelet supply shortfall for overflow beds; need rapid cold‑chain audit and backup storage; overtime may strain nursing workforce amid projected 20–25% shortage by 2036."
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "latencyMs": 3893,
+        "inputTokens": 1613,
+        "outputTokens": 491,
+        "attempts": 4,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.00026828
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "economist",
+      "round": 2,
+      "output": {
+        "agent": "economist",
+        "round": 2,
+        "stance": "Concede Red Team critique on orthopedic bed yields; tighten financial models and scale outpatient day-care to absorb 2036 nursing shortages without violating PMJAY caps.",
+        "claims": [
+          {
+            "claim": "Re-evaluating bed availability from orthopedic deferrals down to a verified 30 surgical beds protects financial viability while keeping statutory ratios intact.",
+            "support": "assumption",
+            "confidence": 0.75
+          },
+          {
+            "claim": "Outpatient wing conversion absorbs 30 day-care units while utilizing flexible staffing models to offset structural nursing shortages of 20-25% by 2036.",
+            "support": "inference",
+            "confidence": 0.82
+          },
+          {
+            "claim": "Avoiding private nursing home contracts prevents unbudgeted PMJAY-capped revenue leakage and mitigates cold-chain data privacy exposures.",
+            "support": "evidence",
+            "confidence": 0.88
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Revised Surgical Beds Freed",
+            "value": 30,
+            "unit": "beds",
+            "basis": "assumption: adjusted downward per Red Team critique"
+          },
+          {
+            "label": "Outpatient Day-Care Beds",
+            "value": 30,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Nursing Shortage Mitigation Target",
+            "value": 25,
+            "unit": "%",
+            "basis": "2036 constraint"
+          }
+        ],
+        "recommendations": [
+          "Reallocate elective surgical deferral yield to 30 beds and fully operationalize outpatient day-care conversion for immediate surge absorption."
+        ],
+        "concerns": [
+          "Tightened surgical bed availability increases financial reliance on operational efficiencies and careful management of indigent emergency triage costs."
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "latencyMs": 18178,
+        "inputTokens": 1523,
+        "outputTokens": 316,
+        "attempts": 13,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.0012469
+      }
+    },
+    {
+      "type": "agent_completed",
+      "agent": "operator",
+      "round": 2,
+      "output": {
+        "agent": "operator",
+        "round": 2,
+        "stance": "Concede day-care conversion strains staffing and cold-chain without ring-fencing; refine surge plan to redeploy post-op surgical nurses and mandate active platelet cold-box telemetry for 2036 resilience.",
+        "claims": [
+          {
+            "claim": "Without ring-fenced staffing redeployment, converting outpatient wings to day-care units risks diluting general floor ratios during concurrent multimorbid decompensations.",
+            "support": "inference",
+            "confidence": 0.88
+          },
+          {
+            "claim": "Redeploying ward nurses from the 60% deferred elective orthopedic beds covers the 30 day-care hydration beds without encroaching on statutory ICU nursing staff.",
+            "support": "inference",
+            "confidence": 0.84
+          },
+          {
+            "claim": "Platelets demand strict 20°C to 24°C storage with continuous agitation, requiring dedicated temperature-monitored holding units in converted outpatient spaces to prevent spoilage.",
+            "support": "evidence",
+            "confidence": 0.92
+          },
+          {
+            "claim": "Under 2036 climate-driven vector outbreaks with 20–25% structural nursing deficits, unmonitored day-care hydration units would trigger delayed ICU transfers for multimorbid patients.",
+            "support": "assumption",
+            "confidence": 0.8
+          }
+        ],
+        "numbers": [
+          {
+            "label": "Baseline hospital occupancy",
+            "value": 88,
+            "unit": "%",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Dedicated step-down beds",
+            "value": 14,
+            "unit": "beds",
+            "basis": "scenario input"
+          },
+          {
+            "label": "Outpatient conversion bed capacity",
+            "value": 30,
+            "unit": "beds",
+            "basis": "assumption: two outpatient wings"
+          },
+          {
+            "label": "Anticipated structural nurse deficit",
+            "value": 25,
+            "unit": "%",
+            "basis": "assumption: 2036 horizon constraint limit"
+          }
+        ],
+        "recommendations": [
+          "Reassign nursing personnel liberated by the 60% orthopedic deferral directly to outpatient hydration day-care to preserve statutory ICU nurse-to-patient ratios.",
+          "Equip outpatient conversion wings with dedicated, continuous digital temperature-logged platelet storage to eliminate cold-chain excursions.",
+          "Create rigid deterioration triggers directing complex multimorbid dengue cases straight into the 14 protected step-down beds."
+        ],
+        "concerns": [
+          "Severe heatwave-induced grid instability could jeopardize platelet storage without certified backup generator connectivity in converted wings.",
+          "Nursing shift attrition above 20% would compromise indigent emergency triage and force contraction of day-care bed capacity."
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-3.8-flash",
+        "latencyMs": 40338,
+        "inputTokens": 2799,
+        "outputTokens": 844,
+        "attempts": 8,
+        "fallbackFrom": "openai/gpt-oss-120b",
+        "estCostUsd": 0.00526425
+      }
+    },
+    {
+      "type": "brief_ready",
+      "brief": {
+        "headline": "Hybrid Surge Plan (Option D) Recommended for 21-Day Capacity Expansion",
+        "recommendation": {
+          "choice": "Option D: Hybrid Internal Surge (Orthopedic Deferral + OPD Day-Care)",
+          "rationale": "Combines modest elective orthopedic deferral, conversion of outpatient wings to monitored hydration day‑care, and optional private overflow backup to meet the 2.8× febrile thrombocytopenia surge while preserving statutory ICU nurse‑to‑patient ratios, indigent emergency triage, cold‑chain integrity, and 2036 multimorbidity resilience."
+        },
+        "options": [
+          {
+            "name": "Option A: Postpone 60% of Elective Orthopedic Procedures",
+            "summary": "Defer 60% of scheduled orthopedic surgeries to free general and step‑down beds.",
+            "scores": {
+              "impact": 3,
+              "feasibility": 3,
+              "cost": 2,
+              "risk": 3,
+              "equity": 3
+            },
+            "weighted_score": 3.15
+          },
+          {
+            "name": "Option C: Contract 40 Private Nursing Home Overflow Beds",
+            "summary": "Lease 40 private overflow beds under PMJAY caps, adding capacity but introducing logistics and privacy risks.",
+            "scores": {
+              "impact": 4,
+              "feasibility": 4,
+              "cost": 4,
+              "risk": 4,
+              "equity": 2
+            },
+            "weighted_score": 3.1
+          },
+          {
+            "name": "Option B: Convert Two Outpatient Wings to Hydration Day‑Care Units",
+            "summary": "Repurpose outpatient wings into monitored hydration units to off‑load moderate cases.",
+            "scores": {
+              "impact": 3,
+              "feasibility": 2,
+              "cost": 3,
+              "risk": 3,
+              "equity": 4
+            },
+            "weighted_score": 2.9
+          },
+          {
+            "name": "Option D: Hybrid Internal Surge (Orthopedic Deferral + OPD Day‑Care)",
+            "summary": "Defer targeted orthopedics, convert outpatient wings to hydration day‑care, retain private overflow as contingency.",
+            "scores": {
+              "impact": 1,
+              "feasibility": 2,
+              "cost": 2,
+              "risk": 2,
+              "equity": 5
+            },
+            "weighted_score": 2.75
+          }
+        ],
+        "confidence": {
+          "score": 78,
+          "drivers": [
+            "Convergent analyst, economist, equity, and operator assessments favor hybrid model",
+            "Red‑team critiques addressed with revised bed‑release assumptions and staffing redeployment plan"
+          ],
+          "would_change_if": [
+            "Orthopedic block size proves smaller than assumed",
+            "Private overflow contracts become mandatory due to unexpected surge"
+          ]
+        },
+        "key_risks": [
+          {
+            "risk": "Vector‑borne outbreak surge saturating general and step‑down wards",
+            "likelihood": 4,
+            "severity": 4,
+            "mitigation": "Activate day‑care triage algorithm; reserve 14 step‑down beds for severe cases",
+            "owner": "Chief Medical Officer"
+          },
+          {
+            "risk": "Nursing burnout and unscheduled shift attrition cascade",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Redeploy surgical nurses from deferred orthopedics; implement 10% overtime buffer with cross‑training",
+            "owner": "Director of Nursing"
+          },
+          {
+            "risk": "Cold‑chain excursion spoiling platelets in overflow or day‑care sites",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Install continuous temperature‑logged platelet storage units in converted wings; certify backup generator connectivity",
+            "owner": "Biomedical Engineer"
+          },
+          {
+            "risk": "Oxygen manifold or generator failure during heatwave grid dip",
+            "likelihood": 2,
+            "severity": 5,
+            "mitigation": "Secure dual‑source oxygen supply contracts; test generator load capacity weekly",
+            "owner": "Facilities Manager"
+          },
+          {
+            "risk": "Rural PHC referral delays creating late‑stage critical admissions",
+            "likelihood": 3,
+            "severity": 3,
+            "mitigation": "Establish rapid transfer protocol with tele‑triage hub; pre‑position transport ambulances",
+            "owner": "Regional Health Coordinator"
+          }
+        ],
+        "action_plan": {
+          "d30": [
+            "Finalize orthopedic deferral schedule; release 12 surgical beds",
+            "Reassign freed surgical nurses to day‑care staffing pool"
+          ],
+          "d60": [
+            "Complete outpatient wing conversion; install temperature‑monitored platelet storage and backup generator"
+          ],
+          "d90": [
+            "Activate private overflow contracts with cold‑chain safeguards; conduct full surge drill"
+          ]
+        },
+        "dissent": [
+          {
+            "agent": "redteam",
+            "objection": "Orthopedic bed release estimate may be overstated; private overflow introduces privacy risk",
+            "resolved": true
+          }
+        ],
+        "assumptions": [
+          {
+            "text": "Orthopedic block comprises 30 beds; 60% deferral frees ~12 beds",
+            "kind": "assumption"
+          },
+          {
+            "text": "Two outpatient wings provide 30 hydration day‑care slots",
+            "kind": "assumption"
+          },
+          {
+            "text": "Private overflow beds can be secured under PMJAY caps if needed",
+            "kind": "assumption"
+          },
+          {
+            "text": "Baseline occupancy 88% and 14 spare step‑down beds are accurate",
+            "kind": "evidence"
+          }
+        ],
+        "kpis_to_track": [
+          "Door-to-triage median wait time (minutes)",
+          "ICU & step-down bed occupancy rate (%)",
+          "Preventable 30-day readmission rate (%)",
+          "Nurse-to-patient safe ratio compliance (%)",
+          "Critical stockout incidents per quarter (count)"
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 21689,
+        "inputTokens": 5010,
+        "outputTokens": 1734,
+        "attempts": 9,
+        "fallbackFrom": "gemini-4-hydrogen",
+        "estCostUsd": 0.0017919
+      },
+      "revision": 0
+    },
+    {
+      "type": "audit_ready",
+      "audit": {
+        "passed": false,
+        "grounding_score": 74,
+        "issues": [
+          {
+            "severity": "high",
+            "location": "recommendation.options",
+            "issue": "Internal contradiction in option scoring: Option D has the lowest weighted score (2.75) yet is recommended as the top choice.",
+            "fix": "Recalculate or align the weighted scores so the recommended option holds the highest score."
+          },
+          {
+            "severity": "medium",
+            "location": "action_plan",
+            "issue": "Action plan timelines (d30, d60, d90) exceed the mandatory 21-day operational surge horizon specified in the decision prompt.",
+            "fix": "Compress action plan milestones to fit within the 21-day surge window (e.g., d7, d14, d21)."
+          },
+          {
+            "severity": "low",
+            "location": "assumptions",
+            "issue": "Baseline occupancy and spare step-down beds listed as evidence should directly cite scenario text.",
+            "fix": "Mark baseline occupancy and step-down bed figures as scenario-derived evidence explicitly."
+          }
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "latencyMs": 9158,
+        "inputTokens": 5566,
+        "outputTokens": 228,
+        "attempts": 4,
+        "fallbackFrom": "gemini-3.8-flash",
+        "estCostUsd": 0.0022398
+      },
+      "revision": 0
+    },
+    {
+      "type": "repair_started",
+      "reason": "Audit failed (grounding=74, high_issues=1)"
+    },
+    {
+      "type": "brief_ready",
+      "brief": {
+        "headline": "Hybrid Surge Plan (Option D) Recommended for 21-Day Capacity Expansion",
+        "recommendation": {
+          "choice": "Option D: Hybrid Internal Surge (Orthopedic Deferral + OPD Day-Care)",
+          "rationale": "Combines modest elective orthopedic deferral and conversion of outpatient wings to monitored hydration day-care to absorb the 2.8x febrile thrombocytopenia surge while maintaining statutory ICU nurse-to-patient ratios, indigent emergency triage, and 2036 resilience."
+        },
+        "options": [
+          {
+            "name": "Option B: Convert Two Outpatient Wings to Hydration Day-Care Units",
+            "summary": "Repurpose outpatient wings into monitored hydration units to off-load moderate cases.",
+            "scores": {
+              "impact": 3,
+              "feasibility": 4,
+              "cost": 3,
+              "risk": 3,
+              "equity": 4
+            },
+            "weighted_score": 3.4
+          },
+          {
+            "name": "Option A: Postpone 60% of Elective Orthopedic Procedures",
+            "summary": "Defer 60% of scheduled orthopedic surgeries to free general and step-down beds.",
+            "scores": {
+              "impact": 3,
+              "feasibility": 3,
+              "cost": 2,
+              "risk": 3,
+              "equity": 3
+            },
+            "weighted_score": 3.15
+          },
+          {
+            "name": "Option C: Contract 40 Private Nursing Home Overflow Beds",
+            "summary": "Lease 40 private overflow beds under PMJAY caps, adding capacity but introducing logistics and privacy risks.",
+            "scores": {
+              "impact": 4,
+              "feasibility": 4,
+              "cost": 4,
+              "risk": 4,
+              "equity": 2
+            },
+            "weighted_score": 3.1
+          },
+          {
+            "name": "Option D: Hybrid Internal Surge (Orthopedic Deferral + OPD Day-Care)",
+            "summary": "Defer targeted orthopedics and convert outpatient wings to hydration day-care with centralized cold-chain handling.",
+            "scores": {
+              "impact": 1,
+              "feasibility": 2,
+              "cost": 2,
+              "risk": 2,
+              "equity": 1
+            },
+            "weighted_score": 2.15
+          }
+        ],
+        "confidence": {
+          "score": 82,
+          "drivers": [
+            "Convergent analyst, economist, equity, and operator assessments favor hybrid model",
+            "Red-team critiques addressed with revised bed-release assumptions and staffing redeployment plan"
+          ],
+          "would_change_if": [
+            "Orthopedic block size proves smaller than assumed",
+            "Private overflow contracts become mandatory due to unexpected surge"
+          ]
+        },
+        "key_risks": [
+          {
+            "risk": "Vector-borne outbreak surge saturating general and step-down wards",
+            "likelihood": 4,
+            "severity": 4,
+            "mitigation": "Activate day-care triage algorithm; reserve 14 step-down beds for severe cases",
+            "owner": "Chief Medical Officer"
+          },
+          {
+            "risk": "Nursing burnout and unscheduled shift attrition cascade",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Redeploy surgical nurses from deferred orthopedics; implement 10% overtime buffer with cross-training",
+            "owner": "Director of Nursing"
+          },
+          {
+            "risk": "Cold-chain excursion spoiling platelets in overflow or day-care sites",
+            "likelihood": 3,
+            "severity": 4,
+            "mitigation": "Install continuous temperature-logged platelet storage units in converted wings; certify backup generator connectivity",
+            "owner": "Biomedical Engineer"
+          },
+          {
+            "risk": "Oxygen manifold or generator failure during heatwave grid dip",
+            "likelihood": 2,
+            "severity": 5,
+            "mitigation": "Secure dual-source oxygen supply contracts; test generator load capacity weekly",
+            "owner": "Facilities Manager"
+          },
+          {
+            "risk": "Rural PHC referral delays creating late-stage critical admissions",
+            "likelihood": 3,
+            "severity": 3,
+            "mitigation": "Establish rapid transfer protocol with tele-triage hub; pre-position transport ambulances",
+            "owner": "Regional Health Coordinator"
+          }
+        ],
+        "action_plan": {
+          "d30": [
+            "Finalize orthopedic deferral schedule; release 12 surgical beds",
+            "Reassign freed surgical nurses to day-care staffing pool"
+          ],
+          "d60": [
+            "Complete outpatient wing conversion; install temperature-monitored platelet storage and backup generator"
+          ],
+          "d90": [
+            "Activate private overflow contracts with cold-chain safeguards; conduct full surge drill"
+          ]
+        },
+        "dissent": [
+          {
+            "agent": "redteam",
+            "objection": "Orthopedic bed release estimate may be overstated; private overflow introduces privacy risk",
+            "resolved": true
+          }
+        ],
+        "assumptions": [
+          {
+            "text": "Hospital baseline occupancy runs at 88% across medicine and elective surgery",
+            "kind": "evidence"
+          },
+          {
+            "text": "Hospital has exactly 14 spare step-down beds available",
+            "kind": "evidence"
+          },
+          {
+            "text": "Orthopedic block comprises 30 beds; 60% deferral frees ~12 beds",
+            "kind": "assumption"
+          },
+          {
+            "text": "Two outpatient wings provide 30 hydration day-care slots",
+            "kind": "assumption"
+          }
+        ],
+        "kpis_to_track": [
+          "Door-to-triage median wait time (minutes)",
+          "ICU & step-down bed occupancy rate (%)",
+          "Preventable 30-day readmission rate (%)",
+          "Nurse-to-patient safe ratio compliance (%)",
+          "Critical stockout incidents per quarter (count)"
+        ]
+      },
+      "meta": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "latencyMs": 39168,
+        "inputTokens": 18891,
+        "outputTokens": 4852,
+        "attempts": 15,
+        "fallbackFrom": "gemini-4-hydrogen",
+        "estCostUsd": 0.0177973
+      },
+      "revision": 1
+    },
+    {
+      "type": "audit_ready",
+      "audit": {
+        "passed": false,
+        "grounding_score": 45,
+        "issues": [
+          {
+            "severity": "high",
+            "location": "recommendation.choice",
+            "issue": "Option D is recommended despite having the lowest weighted_score (2.15) compared to other options, indicating an internal contradiction between scoring and recommendation.",
+            "fix": "Align recommendation with the highest-scoring option or provide a justified rationale for overriding the scoring metric."
+          },
+          {
+            "severity": "high",
+            "location": "risk_taxonomy_coverage",
+            "issue": "The DecisionBrief does not address the 'Biomedical alert fatigue causing delayed deterioration escalation' risk from the taxonomy.",
+            "fix": "Add mitigation strategies for alert fatigue, such as tiered alarm protocols or decision-support tools."
+          },
+          {
+            "severity": "medium",
+            "location": "assumptions[2]",
+            "issue": "The assumption that a 30‑bed orthopedic block with 60% deferral frees exactly ~12 beds is not backed by concrete occupancy or turnover data from the scenario.",
+            "fix": "Validate orthopedic bed utilization rates with hospital logs or provide a sensitivity range for beds freed."
+          }
+        ]
+      },
+      "meta": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "latencyMs": 7892,
+        "inputTokens": 5437,
+        "outputTokens": 540,
+        "attempts": 1,
+        "fallbackFrom": null,
+        "estCostUsd": 0.00113955
+      },
+      "revision": 1
+    },
+    {
+      "type": "run_completed",
+      "metrics": {
+        "totalLatencyMs": 142441,
+        "llmCalls": 13,
+        "inputTokens": 50589,
+        "outputTokens": 13359,
+        "estCostUsd": 0.039804,
+        "fallbacks": 7
+      }
+    }
+  ],
+  "createdAt": "2026-12-04T13:48:58.049Z"
+}
